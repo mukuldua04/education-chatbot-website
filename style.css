@@ -1,0 +1,97 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f4f7fb;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:linear-gradient(90deg,#4e54c8,#8f94fb);
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(120deg,#667eea,#764ba2);
+color:white;
+}
+
+.hero button{
+padding:12px 25px;
+font-size:16px;
+border:none;
+border-radius:25px;
+background:white;
+color:#333;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#eee;
+}
+
+.section-title{
+text-align:center;
+margin-top:50px;
+}
+
+.course-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+padding:40px;
+}
+
+.course-card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:12px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.course-card:hover{
+transform:translateY(-10px);
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+padding:40px;
+}
+
+.feature{
+background:white;
+padding:25px;
+width:220px;
+border-radius:12px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+#contact{
+text-align:center;
+padding:60px;
+background:#eef1ff;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#333;
+color:white;
+}
